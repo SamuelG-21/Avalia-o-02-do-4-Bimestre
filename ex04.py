@@ -25,3 +25,13 @@ for i in range(10):
 for j in range(10):
     num = int(input(f"Digite o {j+1}° número: "))
     B.append(num)
+
+C = []
+
+for i in range(10):
+    elemento = (A[i] ** 2) + (B[j] ** 2)
+    C.append(elemento)
+
+C.sort(reverse=True)
+
+print(f"Matriz C em ordem decrescente: {C}")
